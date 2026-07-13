@@ -47,7 +47,7 @@
         bindings = <&kp TILDE &kp SPACE>;
       };
       caret_spc: caret_spc {
-        label = "ZM_tilde_spc";
+        label = "ZM_caret_spc";
         compatible = "zmk,behavior-macro";
         #binding-cells = <0>;
         tap-ms = <30>;
