@@ -1,0 +1,28 @@
+config ZMK_BATTERY_LED
+    bool "Show battery state on the RGB underglow"
+    default y
+    depends on ZMK_RGB_UNDERGLOW && ZMK_BATTERY_REPORTING
+
+if ZMK_BATTERY_LED
+
+config ZMK_BATTERY_LED_LOW_THRESHOLD
+    int "Blink red at or below this battery percentage"
+    default 20
+    range 1 99
+
+config ZMK_BATTERY_LED_FULL_THRESHOLD
+    int "Breathe green at or above this battery percentage while on USB"
+    default 100
+    range 50 100
+
+config ZMK_BATTERY_LED_REMINDER_MINUTES
+    int "Minutes between low-battery blinks while typing"
+    default 5
+    range 1 60
+
+config ZMK_BATTERY_LED_BRIGHTNESS
+    int "Indicator brightness (0-255)"
+    default 60
+    range 1 255
+
+endif

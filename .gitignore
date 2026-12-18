@@ -1,0 +1,9 @@
+.west/
+zmk/
+zephyr/
+modules/
+optional/
+build/
+build-left/
+build-right/
+firmware/
