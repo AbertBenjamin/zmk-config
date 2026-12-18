@@ -1,0 +1,4 @@
+name: battery-led
+build:
+  cmake: .
+  kconfig: Kconfig
